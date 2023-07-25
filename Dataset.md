@@ -3,7 +3,7 @@ As an avid basketball fan, I sought out to find a dataset related to the NBA, ho
 ## QUESTIONS #
 There are many interesting questions that could potentially be answered from this dataset. A few examples include:
 * How does height correlate to career longevity?
-* Which statistic is correlated with the highest career earnings?
+* Which statistic is the most correlated with higher career earnings?
 * How much has the average salary increased per year over the last 40 so years?
 * Which state produces the most NBA players? Which state produces the highest earning players?
 * Which team pays or has paid the most to their players?
