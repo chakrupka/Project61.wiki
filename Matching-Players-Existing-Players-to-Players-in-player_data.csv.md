@@ -27,7 +27,7 @@
 #### Fixing Player Data ####
   - Went through and manually fixed all 10 name and birthday errors
   - Other 25 players would be dropped from table as they had no stats
-  - Created a new table called years (id, yrstart, yrend, totalyrs) and began inserting data:
+  - Created a new table called `years (id, yrstart, yrend, totalyrs)` and began inserting data:
 
   <img width="1010" alt="Screenshot 2023-08-14 at 2 43 44 PM" src="https://github.com/chakrupka/Project61/assets/107597448/123d8053-c28e-4fc3-8e4f-2a1971b499ef">
 
