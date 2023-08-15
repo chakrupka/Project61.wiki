@@ -2,7 +2,7 @@
 #### Identifying Players ####
 - Players in `player_data.csv` were not uniquely identified, unlike my existing player info. 
 - Can't simply match by name, as many NBA players have shared names before
-- Need another identifier, birthday and a certainty of uniqueness. Queried the data, which returned no results, verifying my data.
+- Need another identifier, birthday and a certainty of uniqueness. Queried the data, which returned no results, verifying that my selection would be unique.
 
   <img width="628" alt="Screenshot 2023-08-14 at 2 36 42 PM" src="https://github.com/chakrupka/Project61/assets/107597448/bd0d50ed-5f85-4869-9b8f-e521ac9520bb">
 
