@@ -1,5 +1,4 @@
-### Examination ###
-#### Identifying Players ####
+### Identifying Players ###
 - Players in `player_data.csv` were not uniquely identified, unlike my existing player info. 
 - Can't simply match by name, as many NBA players have shared names before
 - Need another identifier, birthday and a certainty of uniqueness. Queried the data, which returned no results, verifying that my selection would be unique.
@@ -24,7 +23,7 @@
     - 25 due to name mishap as `player_data.csv` used full names sometimes, or simply not included in data. 
       - Further investigation revealed these 25 players had salaries for 2017-2018 season but did not get any playing time, thus had no stats
 
-#### Fixing Player Data ####
+### Fixing Player Data ###
   - Went through and manually fixed all 10 name and birthday errors
   - Other 25 players would be dropped from table as they had no stats
   - Created a new table called `years (id, yrstart, yrend, totalyrs)` and began inserting data:
