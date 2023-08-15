@@ -49,6 +49,6 @@
   <img width="799" alt="Screenshot 2023-08-14 at 2 50 30 PM" src="https://github.com/chakrupka/Project61/assets/107597448/113a49a0-418e-46b6-a223-993356b2d522">
 
 I searched through the updated data, and it was, for the most part, as accurate as I would possibly be able to get it, and much more accurate than before.  
-[(Return to Database Implementation)](https://github.com/chakrupka/Project61/wiki/Database-Implementation)
+[(Return to Database Implementation)](https://github.com/chakrupka/Project61/wiki/Database-Implementation#later-realizations-and-subsequent-alterations)
 
 
