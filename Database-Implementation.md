@@ -52,6 +52,5 @@
     - Major issue: how was I going to match each player up?
     - This was a very long process; It is documented on its own page, which can be found [here.](https://github.com/chakrupka/Project61/wiki/Matching-Players-Existing-Players-to-Players-in-player_data.csv)
 - After that was done, I looked over my data once more, and everything was looking great. 
-- Finally, I used the Data Export Wizard to export a create schema file for my entire database, which I cleaned up a bit, and may be found [here.](https://github.com/chakrupka/Project61/blob/main/createtable.sql) The final schema for the table:
-
-  <img width="180" alt="Screenshot 2023-08-14 at 2 54 34 PM" src="https://github.com/chakrupka/Project61/assets/107597448/124aab1d-e62a-4d54-b226-aa07075c2868">
+- Finally, I used the Data Export Wizard to export a create schema file for my entire database, which I cleaned up a bit, and may be found [here.](https://github.com/chakrupka/Project61/blob/main/createtable.sql) 
+- I have uploaded screenshots of the schemas and a sample of their data into a Imgur album which may be found [here.](https://imgur.com/a/zY8icut)
