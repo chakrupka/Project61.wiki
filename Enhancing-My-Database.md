@@ -1,30 +1,39 @@
-## Upgrading Functionality ##
-### Initial Thoughts, Attempts, and Issues ###
-#### Ideas ####
+# Upgrading Functionality #
+
+***
+
+## Initial Thoughts, Attempts, and Issues ##
+### Ideas ###
 - My data is centered around players, so I wanted to create a front-end interface that would function like a search engine
 - Needed method to connect database to some sort of site or server
 - My initial attempt at this followed a tutorial the professor had shared from a another student, involving uploaded the database into an instance running on AWS
 - After following the steps, I wasn't really sure what to do next. I started looking for other methods
-#### Flask ####
+### Flask ###
 - Came across Flask, a python-based web framework that seemed perfect for small scale projects
 - As I had never used Flask before, I searched up for some introductions/tutorials, primarily following the one found [here](https://www.digitalocean.com/community/tutorial-series/how-to-create-web-sites-with-flask), on DigitalOcean.com
 - Ran into another issue right at the beginning of learning Flask—I had no background in HTML. I was able to find decent tutorial/information on DigitalOcean [here](https://www.digitalocean.com/community/tutorial-series/how-to-build-a-website-with-html), with the basics being fairly straight forward
 - After learning the HTML bits, I worked through Flask, and once I felt semi-comfortable I began working on what would be my project
-- Also should mention I am working with Jinja2, which was included in the tutorial to interact with Flask efficiently 
-### Building the Website  ###
-#### Connecting the Database ####
+- Also should mention I am working with Jinja2, which was included in the tutorial to interact with Flask efficiently
+
+***
+
+## Building the Website  ##
+### Connecting the Database ###
 - I needed a way to connect my database to my Flask app
 - MySQL has it's own module for this, [MySQL Connector](https://www.mysql.com/products/connector/)
 - I followed the documentation provided, it was fairly straight forward as I was only querying the database
 - Successfully connected to my database
-#### Website Framework ####
+### Website Framework ###
 - For the framework of my website, I used what I had done in the tutorial I had initially followed for HTML
 - Used basic bootstrap framework for website outline, [sourced from bootstrap](https://getbootstrap.com/docs/4.3/getting-started/download/)
 - Outlined some ideas for different pages:
   - Needed a general player search engine page
   - Wanted a data analysis page
   - Wanted a page about teams and team payrolls
-### Creating the Search Engine ###
+
+***
+
+## Creating the Search Engine ##
 - Roadblocks:
   - Multiple players with same name, can't just link directly from full name to stats page
   - Some names are difficult to write out in full
@@ -69,8 +78,11 @@
     {% endfor %}
     {% endblock%}
 ```
-### Creating the Player Profile ###
-#### Player Profile: Stats ####
+
+***
+
+## Creating the Player Profile ##
+### Player Profile: Stats ###
 - This step was fairly straight forward, but still was incredibly time consuming
 - Started with gathering stats
   - Broke down the queries into groups by relation
@@ -83,7 +95,7 @@
   `https://www.basketball-reference.com/req/202106291/images/headshots/(id).jpg`
 -   Thus was able to load by replacing with the id variable of the player
 - Messed around with formatting for a while to make it all look good
-#### Player Profile: Salary ####
+### Player Profile: Salary ###
 - Initially, the stats were going to be their own page. 
 - Messed around with search engine, added two links next to names one for stats one for salary
 - Also ordered search results by draft year
