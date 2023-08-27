@@ -6,3 +6,5 @@
 ### [Database Implementation](https://github.com/chakrupka/Project61/wiki/Database-Implementation) ###
 ### [Matching Players Existing Players to Players in player_data.csv](https://github.com/chakrupka/Project61/wiki/Matching-Players-Existing-Players-to-Players-in-player_data.csv) ###
 ### [Question & Investigation](https://github.com/chakrupka/Project61/wiki/Answering-A-Question) ###
+## Module 4 ##
+### [Database Enhancement](https://github.com/chakrupka/Project61/wiki/Enhancing-My-Database) ###
