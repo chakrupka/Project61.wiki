@@ -1,0 +1,26 @@
+There is an incredible amount of information that could be gathered from my data. My website is structured to allow for great flexibility and modulation when it comes to player and team data. In fact, without meaning to, I answered one of my initial questions—which team pays their players the most?–through my team payroll section. I was also able to query and display data to answer some of my other initial questions. 
+### Question 1: Which state produces the most players? / Which state produces the highest earning players? ###
+<img width="612" alt="Screenshot 2023-08-27 at 3 43 56 PM" src="https://github.com/chakrupka/Project61/assets/107597448/c4872fcf-4ee6-48b4-9e78-9b9787bf3a19">
+
+Let's break this down. There isn't much suprise in the top 4. We have:
+- California: the largest state, with a major basketball hotspot in LA and beautiful weather permitting year round play. It's no surprise to be at the top 
+- New York: New York City is the birthplace of basketball.
+- Illinois: Chicago Bulls were one of the most popular sports teams in the world, basketball in Chicago is incredibly popular
+- Texas: One of the most populated states in the US, with major focus on athletics
+What is interesting is that Spain actually has the highest earnings per player from any state or country with more than 10 players, with an average of over $40,000,000. Spain also has had relatively high olympic success since the 90s, perhaps offering confidence in this correlation. ¡Jugadoras fuertes!
+
+### Question 2: Which college's players have earned the most in the NBA?  ###
+<img width="622" alt="Screenshot 2023-08-27 at 3 51 02 PM" src="https://github.com/chakrupka/Project61/assets/107597448/aeb13c78-eba0-44c7-97c1-065af4005eae">
+
+Looking at the colleges here, almost all of them are in southern regions of the United States, besides Connecticut College, who has by far the strongest basketball program along the north east coast. The big surprises to me are Georgia Institute of Technology and Georgetown University (perhaps "Georg" gives some sort of basketball boost...) given that neither are particularly renowned for their athletics programs. It's similar to Connecticut College, making this list offer some insight to the ability for basketball to exist in its own realm of college athletics. March Madness is so much more fun because of this, in my opinion.
+
+### Question 3: Which players have earned the most? ###
+<img width="306" alt="Screenshot 2023-08-27 at 3 56 03 PM" src="https://github.com/chakrupka/Project61/assets/107597448/5092bdca-35bd-45a4-b351-cbacecad417f">
+
+Using my new search engine lets us search up information about these players rather easily. Doing so, we can get some interesting information about the type of player that is earning so much. Interesting, 6 of the top 10 players were primarily big centers, while 2 of the remaining four were power forwards. There are only two true guards in the top 10, and neither were point guards, but rather shooting gaurds: Kobe and Joe Johnson. Why is there no true point guard that appears on this list? What is most interesting, is that if we were to look at the total career earnings today, _three_ of the _top five_ would be true point guards: Chris Paul, with $359,109,419; Russell Westbrook with $336,430,062; and Steph Curry, with $302,806,362. However, the most recent largest contract in NBA history went once again to a center-Nikola Jokic-who last year signed a **5 year / $276,122,630** contract. That alone would place him in the top five in _career earnings_ at the end of the 2018 season. Two things to be gathered here: positions in the nba seem to move in and out of demand, and the amount the players are making has skyrocketed in the past decade.
+
+### Question 4: How does height correlate to career longevity? ###
+<img width="282" alt="Screenshot 2023-08-27 at 4 18 53 PM" src="https://github.com/chakrupka/Project61/assets/107597448/382d906f-d0df-4e43-b3a3-075a678e2124">
+<img width="265" alt="Screenshot 2023-08-27 at 4 19 04 PM" src="https://github.com/chakrupka/Project61/assets/107597448/bb2bb0a2-a25f-42d1-8d33-d553676c7776">
+
+To the left is the first 15 or so results, and to the right is the last five. There is something obviously strange about these results—why are three of the top four results below the _average height in the US_? If we look up these players through the search engine, we can find that they are actually the three shortest players in NBA history: Muggsy Bogues (5'3"), Earl Boykins (5'5"), Spud Webb (5'6"). None of these players earned particularly much, in fact, Muggsy only earned about $18,000,000 over his entire career. All three of these players were known for having incredibly entertaining, explosive, and gritty playstyles. They carved niches for themselves and continuously proved their purpose.  I wanted to include the other top 10 results and bottom 5, which align much more closely with what we expect. Taller (but not too tall!) players tend to last longer, while shorter players do seem to have a disadvantage in the NBA. At the end of the day though, it truly seems to be what you are willing to give and how you mold into—or defy—your surroundings. 
