@@ -24,7 +24,6 @@
 - I followed the documentation provided, it was fairly straight forward as I was only querying the database
 - Successfully connected to my database
 ### Website Framework ###
-- For the framework of my website, I used what I had done in the tutorial I had initially followed for HTML
 - Used basic bootstrap framework for website outline, [sourced from bootstrap](https://getbootstrap.com/docs/4.3/getting-started/download/)
 - Outlined some ideas for different pages:
   - Needed a general player search engine page
