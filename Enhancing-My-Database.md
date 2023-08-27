@@ -210,12 +210,12 @@ ORDER BY sal_unformatted DESC;
 ***
 
 ## References ##
-https://www.digitalocean.com/community/tutorial-series/how-to-create-web-sites-with-flask
-https://www.digitalocean.com/community/tutorial-series/how-to-build-a-website-with-html
-https://www.digitalocean.com/community/tutorials/how-to-use-string-formatters-in-python-3
-https://getbootstrap.com/docs/4.3/getting-started/download/
-https://dev.mysql.com/doc/connector-python/en/
-https://jinja.palletsprojects.com/en/3.1.x/
-https://flask.palletsprojects.com/en/2.3.x/
-https://www.youtube.com/watch?v=mCy52I4exTU
-https://basketball-reference.com/
+https://www.digitalocean.com/community/tutorial-series/how-to-create-web-sites-with-flask  
+https://www.digitalocean.com/community/tutorial-series/how-to-build-a-website-with-html  
+https://www.digitalocean.com/community/tutorials/how-to-use-string-formatters-in-python-3  
+https://getbootstrap.com/docs/4.3/getting-started/download/  
+https://dev.mysql.com/doc/connector-python/en/  
+https://jinja.palletsprojects.com/en/3.1.x/  
+https://flask.palletsprojects.com/en/2.3.x/  
+https://www.youtube.com/watch?v=mCy52I4exTU  
+https://basketball-reference.com/  
