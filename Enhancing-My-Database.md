@@ -13,7 +13,7 @@
 - As I had never used Flask before, I searched up for some introductions/tutorials, primarily following the one found [here](https://www.digitalocean.com/community/tutorial-series/how-to-create-web-sites-with-flask), on DigitalOcean.com
 - Ran into another issue right at the beginning of learning Flask—I had no background in HTML. I was able to find decent tutorial/information on DigitalOcean [here](https://www.digitalocean.com/community/tutorial-series/how-to-build-a-website-with-html), with the basics being fairly straight forward
 - After learning the HTML bits, I worked through Flask, and once I felt semi-comfortable I began working on what would be my project
-- Also should mention I am working with Jinja2, which was included in the tutorial to interact with Flask efficiently
+- Also should mention I am working with Jinja2, which was included in the DigitalOcean tutorial to interact with Flask efficiently
 
 ***
 
@@ -207,3 +207,15 @@ ORDER BY sal_unformatted DESC;
 - Created about page
 - Added all links to navbar
 
+***
+
+## References ##
+https://www.digitalocean.com/community/tutorial-series/how-to-create-web-sites-with-flask
+https://www.digitalocean.com/community/tutorial-series/how-to-build-a-website-with-html
+https://www.digitalocean.com/community/tutorials/how-to-use-string-formatters-in-python-3
+https://getbootstrap.com/docs/4.3/getting-started/download/
+https://dev.mysql.com/doc/connector-python/en/
+https://jinja.palletsprojects.com/en/3.1.x/
+https://flask.palletsprojects.com/en/2.3.x/
+https://www.youtube.com/watch?v=mCy52I4exTU
+https://basketball-reference.com/
