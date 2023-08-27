@@ -40,7 +40,7 @@
 - Decided I would design it as so:
   - User searches for player
   - Matches are returned
-  - Player selects player he wants
+  - User selects player he wants
 - Problem now was how do I actually implement this?
   - Actual query was very simple
   - Struggled a bit with how requests would be handled. Do I send to a new page or not? How do I process input?
