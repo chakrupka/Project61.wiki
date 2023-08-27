@@ -46,29 +46,38 @@
   - Actual query was very simple
   - Struggled a bit with how requests would be handled. Do I send to a new page or not? How do I process input?
 - Solution:
-  - Have search method with an optional parameter:
-```python
-    @app.route('/playerinfo/<id>/')
-    def pinfo(id):
-        stats = query_playerdata(id)
-        salaries = query_playersalaries(id)
-        totalsal = query_totalsalaries(id)
-        return render_template('playerinfo.html', pstats=stats, psals = salaries, ptotal = totalsal)
-```
-  - Default page has search bar that sends the result back to the same page:
-```html
+  - Have a page (playersearch.html) that has search bar, sends the search to psearch function: 
+  ```html
     <form action="/playersearch/" method="post">
         <input type="text" name="player_name" size="30"
         placeholder="Enter a name""></input>
         <input type="submit"
         value="Search">
     </form>
-```
-  - Which is then queried by outer functions in app.py and returned to pinfo
-  - Used a sanitizing function to remove special characters from input and prep it for the query
-  - Query used the "LIKE" function and a string concatenation 
-  - Now, playersearch.html can display the results. Added the year they were drafted to differentiate results.
-```html
+  ```
+    - psearch handles search, if query is submitted, return results back to playersearch.html with matched names:
+  ```python
+    @app.route('/playersearch/', methods=['GET', 'POST'])
+    def psearch():
+        players = ""
+        if request.method == 'POST':
+            req = request.form.get('player_name')
+            if req != "" and not bool(re.match('^[^a-zA-Z0-9]*$', req)):
+                players = query_playername(req)
+        return render_template('playersearch.html', players = players)
+  ```
+    - Two safeguards for input:
+      - psearch checks to make sure the search was valid (contains characters) and makes sure it isn't only special characters
+      - Outer sanitizer function then preps the input for the query, removing any special characters and formatting it correctly to maximize results with the LIKE function:  
+        ```python
+        def sanitizer(in_str):
+            interim_str = in_str.replace(" ", "%").replace("-", "%")
+            sanitized_str = re.sub(r'[^a-zA-Z0-9%]', '', interim_str)
+            return sanitized_str
+        ```
+    - query_playername uses the "LIKE" function with a parameterized input and another string concatenation to match broadly
+    - Now, playersearch.html can display the results. Also added the year they were drafted to differentiate results
+  ```html
     {% if players!="" %}
     <h5 style="margin-top: 10px; margin-bottom: 5px;">Player, Draft year</h5>
     {%endif%}
@@ -77,7 +86,17 @@
         <br>
     {% endfor %}
     {% endblock%}
-```
+  ```
+    - Results/names are links using the url_for method to send a parameter (playerid) to result (pinfo) function
+    - pinfo handles gathering player data
+  ```python
+    @app.route('/playerinfo/<id>/')
+    def pinfo(id):
+        stats = query_playerdata(id)
+        salaries = query_playersalaries(id)
+        totalsal = query_totalsalaries(id)
+        return render_template('playerinfo.html', pstats=stats, psals = salaries, ptotal = totalsal)
+  ```
 
 ***
 
@@ -127,4 +146,64 @@
   - Also added a query that totaled their career salary (ptotal) at the end
 - Thus, the search engine and results page were just about done. This is what the final result looks like:
 ![ezgif com-video-to-gif](https://github.com/chakrupka/Project61/assets/107597448/a798df62-f099-4947-a5ce-b4f634bce0dc)
+
+***
+
+## Team Information ##
+### Initial thoughts ###
+- Wanted something related to the teams in the nba
+- Decided on doing a roster for each team, with payrolls for the last available season
+### Implementation ###
+- My data includes teams that are no longer in existence due to moving or rebranding
+- Need to only get current teams
+  - Solve this with a manual search with a NOT IN function, with a list of teamids that I want to exclude
+- Don't want to manually go through all thirty teams and display their results
+- Solution:
+  - Create a teams page with a list of all thirty teams
+  - Each team has a link to its team page
+  - Achieved this through a function with an optional parameter for the team id
+  - Team id is then processed in a teaminfo function which searches for all players that got paid by that team in the 2017-18 season
+ ### Team Info ###
+- Player info is then processed and formatted into a table
+- Small issue: I wanted the salary to be formatted with comma delimeters (like 1,000 instead of 1000) but _also_ be sorted. MySQL sorts formatted numbers by the first digit and so on, so 900,000 comes before 10,000,000 for example.
+  - Solution: have the Query return two columns, one formatted and one not
+  - Returned table is sorted by the non-formatted column
+  - But only formatted data is used when displayed on the site
+```MySQL
+SELECT p.id, p.name, SUM(s.salary) AS sal_unformatted, FORMAT(SUM(s.salary), 0) AS sal_formatted 
+FROM salaries s JOIN players p ON p.id = s.id 
+WHERE s.season = "2017-18" AND s.team_id = input 
+GROUP BY p.id, p.name 
+ORDER BY sal_unformatted DESC;
+```
+- I also made it so that each player on the payroll would have a link to their own player profile
+- Final result:  
+![ezgif com-video-to-gif (1)](https://github.com/chakrupka/Project61/assets/107597448/87c5d517-7f10-4557-be3c-d13d3d8cb8ab)
+
+***
+
+## Data Analysis ##
+### Questions ###
+- Wanted to have some sample data analysis on the website itself
+- Thought of some sample questions based off my initial ideas
+- Related to colleges, earnings, height
+### Answers ###
+- This page was relatively straightforward, especially because I was much more comfortable working with the whole environment at this point
+- Put questions into dropdown tables
+- Process was simply just querying info then displaying in a nice manner
+- Decided to add a bit extra to the average salary question 
+  - Colored the percent change YoY column based on whether it was an increase or a decrease
+- Final result:  
+![ezgif com-video-to-gif (2)](https://github.com/chakrupka/Project61/assets/107597448/c3f55c67-153e-486c-9bc4-7ca3cea7c63a)
+
+***
+
+## Final steps ##
+### Error Testing ###
+- Created an error catching function that displays a more polished page simply telling the user something has gone wrong, and offering a link to take them home
+- Made sure all aspects of site were working properly
+### Polishing Website ###
+- Created homepage with links to website and github
+- Created about page
+- Added all links to navbar
 
