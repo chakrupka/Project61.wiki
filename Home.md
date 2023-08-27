@@ -8,3 +8,4 @@
 ### [Question & Investigation](https://github.com/chakrupka/Project61/wiki/Answering-A-Question) ###
 ## Module 4 ##
 ### [Database Enhancement](https://github.com/chakrupka/Project61/wiki/Enhancing-My-Database) ###
+### [In-Depth Data Analysis](https://github.com/chakrupka/Project61/wiki/Data-Analysis-(In-Depth))
