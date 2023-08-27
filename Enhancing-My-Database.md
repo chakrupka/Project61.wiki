@@ -1,5 +1,5 @@
 ## Upgrading Functionality ##
-### Initial Thoughts, Attempts, and Issues ### <--new page-->
+### Initial Thoughts, Attempts, and Issues ###
 #### Ideas ####
 - My data is centered around players, so I wanted to create a front-end interface that would function like a search engine
 - Needed method to connect database to some sort of site or server
@@ -11,7 +11,7 @@
 - Ran into another issue right at the beginning of learning Flask—I had no background in HTML. I was able to find decent tutorial/information on DigitalOcean [here](https://www.digitalocean.com/community/tutorial-series/how-to-build-a-website-with-html), with the basics being fairly straight forward
 - After learning the HTML bits, I worked through Flask, and once I felt semi-comfortable I began working on what would be my project
 - Also should mention I am working with Jinja2, which was included in the tutorial to interact with Flask efficiently 
-### Building the Website  ### <--new page-->
+### Building the Website  ###
 #### Connecting the Database ####
 - I needed a way to connect my database to my Flask app
 - MySQL has it's own module for this, [MySQL Connector](https://www.mysql.com/products/connector/)
@@ -24,7 +24,7 @@
   - Needed a general player search engine page
   - Wanted a data analysis page
   - Wanted a page about teams and team payrolls
-#### Creating the Search Engine #### <--new page-->
+### Creating the Search Engine ###
 - Roadblocks:
   - Multiple players with same name, can't just link directly from full name to stats page
   - Some names are difficult to write out in full
@@ -69,7 +69,7 @@
     {% endfor %}
     {% endblock%}
 ```
-#### Creating the Player Profile #### <--new page-->
+### Creating the Player Profile ###
 #### Player Profile: Stats ####
 - This step was fairly straight forward, but still was incredibly time consuming
 - Started with gathering stats
